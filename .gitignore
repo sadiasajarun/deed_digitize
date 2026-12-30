@@ -1,0 +1,19 @@
+# Environment files
+.env
+.env.*
+!.env.example
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+*.log
+recovery/
+
+# Not part of the published prototype
+*.pdf
+*.zip
+qa-evidence/
+resp-b.out
+.claude/
+.claude-project/
